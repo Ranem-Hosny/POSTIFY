@@ -1,0 +1,24 @@
+[data-theme="light"] {
+  --bg: #cfbcf2;
+  --text: #240754;
+  --card: #a081d9;
+  --loginCard: #fff;
+  --loginText: #240754;
+  --textShadow: 0 0 5px var(--bg), 0 0 10px var(--bg), 0 0 20px var(--bg),
+    0 0 40px var(--bg), 0 0 60px var(--bg), 0 0 80px var(--bg);
+  --opacity: none;
+}
+
+[data-theme="dark"] {
+  --bg: #240754;
+  --text: #cfbcf2;
+  --card: #34126f;
+  --loginCard: #b02dff;
+  --loginText: #34126f;
+  --textShadow: 0 0 1px #000, 0 0 9px #000, 0 0 1px #115;
+  --opacity: 0.5;
+}
+
+.card {
+  border-radius: 10px;
+}

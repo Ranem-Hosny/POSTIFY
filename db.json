@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": 1759609973816,
+      "email": "ranemhosni2001@gmail.com",
+      "password": "ranem",
+      "name": "Ranem Hosni ",
+      "profileImage": "https://i.ibb.co/7tHH0DKB/p3.jpg"
+    },
+    {
+      "id": 1759610048071,
+      "email": "amira15@gmail.com",
+      "password": "amira",
+      "name": "Amira Ahmed",
+      "profileImage": "https://i.ibb.co/YB4Y2mQB/person2.jpg"
+    },
+    {
+      "id": 1759610123399,
+      "email": "ahmed@gmail.com",
+      "password": "ahmed",
+      "name": "Ahmed Hosny",
+      "profileImage": null
+    },
+    {
+      "id": 1759610240397,
+      "email": "amr20@gmail.com",
+      "password": "10",
+      "name": "Amr ",
+      "profileImage": "https://i.ibb.co/WpKKxKzJ/person.jpg"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Embrace the Little Things",
+      "description": " Creativity is the key to growth and self-expression. By exploring new ideas, experimenting with different hobbies, and stepping outside your comfort zone, you can unlock new perspectives and inspire yourself in ways you never imagined. Let your imagination run wild and see where it takes you!\n",
+      "imageurl": "https://i.ibb.co/ds3s4bKF/b.jpg",
+      "userId": 1759610048071,
+      "author": "Amira Ahmed",
+      "profileImage": "https://i.ibb.co/YB4Y2mQB/person2.jpg",
+      "id": 1759610078370
+    },
+    {
+      "title": " Healthy Mind, Healthy Life",
+      "description": "Taking care of your mental well-being is just as important as caring for your body. Daily habits like meditation, practicing gratitude, positive thinking, and self-care routines can greatly enhance your mood, focus, and overall happiness. A healthy mind truly leads to a balanced and fulfilling life.",
+      "imageurl": "https://i.ibb.co/yF3xv2yb/l.jpg",
+      "userId": 1759610240397,
+      "author": "Amr ",
+      "profileImage": "https://i.ibb.co/WpKKxKzJ/person.jpg",
+      "id": 1759610262396
+    }
+  ]
+}
